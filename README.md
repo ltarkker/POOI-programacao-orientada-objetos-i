@@ -35,6 +35,8 @@ POOI-programacao-orientada-objetos-i/
 ├── material/                                          # Material de aula (2 itens)
 │   ├── Aula 2 - POOI.pdf                             # Exercícios — diagramas de classes e relacionamentos UML
 │   └── Trabalho aula 1 - POOI.pdf                    # Trabalho — POO vs Programação Estruturada, 4 pilares
+├── notas/                                             # Pauta e avaliação (1 item)
+│   └── ISTEC - Página2.pdf                            # Pauta final — Exame: 11 | Avaliação Contínua: 16 | Total: 12
 └── README.md
 ```
 
